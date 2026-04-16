@@ -1,19 +1,20 @@
 """
 Entry point for the Crescent Harbor Direct Filer.
 
-Loads all scenario files from scenarios/, runs each through the pipeline,
-and writes results.json in the case-study root directory.
-
 Usage:
-    cd case-study
+    # Run all 8 scenarios and write results.json
     python -m filer.main
 
-The mock Authority must be running before transmission scenarios are processed:
+    # Debug a single scenario (prints JSON to stdout, no results.json written)
+    python -m filer.main --scenario 01-aurora-borealis
+
+The mock Authority must be running first:
     docker compose -f mock-customs/docker-compose.yml up -d
 """
 
 from __future__ import annotations
 
+import argparse
 import json
 import pathlib
 import sys
@@ -45,7 +46,40 @@ def _load_scenarios() -> list[dict]:
     return scenarios
 
 
+def _parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        prog="python -m filer.main",
+        description="Crescent Harbor Direct Filer",
+    )
+    parser.add_argument(
+        "--scenario",
+        metavar="SCENARIO_ID",
+        help="Run a single scenario by ID (e.g. 01-aurora-borealis). "
+             "Prints JSON to stdout; does not write results.json.",
+    )
+    return parser.parse_args()
+
+
+def _run_single(scenario_id: str) -> None:
+    files = sorted(f for f in _SCENARIOS_DIR.glob("*.json") if not f.name.startswith("._"))
+    matches = [f for f in files if scenario_id in f.stem]
+    if not matches:
+        print(f"ERROR: No scenario matching '{scenario_id}' in {_SCENARIOS_DIR}", file=sys.stderr)
+        print(f"Available: {[f.stem for f in files]}", file=sys.stderr)
+        sys.exit(1)
+    with matches[0].open() as fh:
+        scenario = json.load(fh)
+    result = pipeline.run(scenario)
+    print(json.dumps(result, indent=2, ensure_ascii=False))
+
+
 def main() -> None:
+    args = _parse_args()
+
+    if args.scenario:
+        _run_single(args.scenario)
+        return
+
     scenarios = _load_scenarios()
     print(f"Loaded {len(scenarios)} scenario(s) from {_SCENARIOS_DIR}")
 

@@ -3,14 +3,14 @@
     {
       "scenario": "01-aurora-borealis",
       "outcome": "accepted",
-      "manifestId": "97E0C47A5F5F43B0A92C1BF992364B77",
-      "receiptId": "70D1BEEFE3FB559D"
+      "manifestId": "DA3C75C1DDEF4832914C8AD12BFA932E",
+      "receiptId": "E76D8053A1FAED7B"
     },
     {
       "scenario": "02-pacific-crest",
       "outcome": "accepted",
-      "manifestId": "D899320147F34820AFC0BD787DD8C9AE",
-      "receiptId": "F91CC0F650BF9AE1",
+      "manifestId": "BA51157F36C64B07A0968C93663A8885",
+      "receiptId": "FDC86BAA60540ADF",
       "warnings": [
         {
           "rule_id": "R-015",
@@ -22,26 +22,26 @@
     {
       "scenario": "03-star-of-helios",
       "outcome": "accepted",
-      "manifestId": "E8C918F1D441483D9E273CD1DD9A35C9",
-      "receiptId": "A07966B5DC0FAEAD"
+      "manifestId": "6BC34C03C2224270BAB8E84940010520",
+      "receiptId": "A7158FC385570085"
     },
     {
       "scenario": "04-iron-brigade",
       "outcome": "accepted",
-      "manifestId": "897188063EBB48D6B697B05586DFFABA",
-      "receiptId": "9025BA83C46409E6"
+      "manifestId": "8618BABC56AE46A0AB8E7B4216146D7A",
+      "receiptId": "585B48C8B11C0D2F"
     },
     {
       "scenario": "05-silver-mariner",
       "outcome": "accepted",
-      "manifestId": "50569BD6B9664C4DB6ACD6CDBE613258",
-      "receiptId": "FEEEFD1F7791534F"
+      "manifestId": "4B7883843ED649A4AD27F9FCBDD46112",
+      "receiptId": "E4A4FF3BF2E94D8A"
     },
     {
       "scenario": "06-northern-lights",
       "outcome": "accepted",
-      "manifestId": "5D2E19E4E1294487BBA0A6498C9488BD",
-      "receiptId": "C95449593A10B9D0",
+      "manifestId": "D7F7F67670384503BBA6D1F35987759D",
+      "receiptId": "CCA1FA82736A4280",
       "warnings": [
         {
           "rule_id": "R-015",
@@ -53,7 +53,7 @@
     {
       "scenario": "07-tempest",
       "outcome": "rejected_by_rules",
-      "manifestId": "65D1819D4A724A2F999E12495C4A44E3",
+      "manifestId": "4F742C3042D84221B852572309760250",
       "errors": [
         {
           "code": "V-301",
@@ -64,7 +64,7 @@
     {
       "scenario": "08-polaris",
       "outcome": "rejected_by_schema",
-      "manifestId": "D7D2604B6B19487C982E74D3290FFCED",
+      "manifestId": "97B43C5C0DEA4C9095893C5267DA2A0D",
       "errors": [
         {
           "code": "M-102",

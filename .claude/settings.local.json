@@ -2,7 +2,11 @@
   "permissions": {
     "allow": [
       "Bash(pip install *)",
-      "Bash(python -c ' *)"
+      "Bash(python -c ' *)",
+      "Bash(python3 *)",
+      "Bash(ls -1 /c/Users/Anthony/Downloads/candidate-packet/case-study/scenarios/*.json)",
+      "Bash(python)",
+      "Bash(python *)"
     ]
   }
 }

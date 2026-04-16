@@ -1,0 +1,76 @@
+{
+  "results": [
+    {
+      "scenario": "01-aurora-borealis",
+      "outcome": "accepted",
+      "manifestId": "97E0C47A5F5F43B0A92C1BF992364B77",
+      "receiptId": "70D1BEEFE3FB559D"
+    },
+    {
+      "scenario": "02-pacific-crest",
+      "outcome": "accepted",
+      "manifestId": "D899320147F34820AFC0BD787DD8C9AE",
+      "receiptId": "F91CC0F650BF9AE1",
+      "warnings": [
+        {
+          "rule_id": "R-015",
+          "code": "R-015",
+          "message": "Manifest contains HAZ container(s) ['TGHU8881113']; flagged for harbormaster review (§6.1)"
+        }
+      ]
+    },
+    {
+      "scenario": "03-star-of-helios",
+      "outcome": "accepted",
+      "manifestId": "E8C918F1D441483D9E273CD1DD9A35C9",
+      "receiptId": "A07966B5DC0FAEAD"
+    },
+    {
+      "scenario": "04-iron-brigade",
+      "outcome": "accepted",
+      "manifestId": "897188063EBB48D6B697B05586DFFABA",
+      "receiptId": "9025BA83C46409E6"
+    },
+    {
+      "scenario": "05-silver-mariner",
+      "outcome": "accepted",
+      "manifestId": "50569BD6B9664C4DB6ACD6CDBE613258",
+      "receiptId": "FEEEFD1F7791534F"
+    },
+    {
+      "scenario": "06-northern-lights",
+      "outcome": "accepted",
+      "manifestId": "5D2E19E4E1294487BBA0A6498C9488BD",
+      "receiptId": "C95449593A10B9D0",
+      "warnings": [
+        {
+          "rule_id": "R-015",
+          "code": "R-015",
+          "message": "Manifest contains HAZ container(s) ['FIN0000002']; flagged for harbormaster review (§6.1)"
+        }
+      ]
+    },
+    {
+      "scenario": "07-tempest",
+      "outcome": "rejected_by_rules",
+      "manifestId": "65D1819D4A724A2F999E12495C4A44E3",
+      "errors": [
+        {
+          "code": "V-301",
+          "message": "declaredValueTotal 7913.89 does not match computed sum of container values 7913.39"
+        }
+      ]
+    },
+    {
+      "scenario": "08-polaris",
+      "outcome": "rejected_by_schema",
+      "manifestId": "D7D2604B6B19487C982E74D3290FFCED",
+      "errors": [
+        {
+          "code": "M-102",
+          "message": "/vessel/vesselType: 'PASSENGER' is not one of ['CONTAINER', 'BULK', 'TANKER', 'RORO', 'GENERAL']"
+        }
+      ]
+    }
+  ]
+}
